@@ -1,0 +1,5 @@
+classical_150/
+├─ 00_raw_books/       # 150本原始文本
+├─ 01_cleaned/         # 清洗后纯正文言
+├─ 02_parallel/        # 现代文 ↔ 文言对
+└─ 03_train/           # 模型训练输出

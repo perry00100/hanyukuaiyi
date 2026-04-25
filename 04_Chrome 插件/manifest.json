@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "小塘榕树 · 省Token加速器",
+  "version": "1.0",
+  "description": "基于150部古籍的文言文语义压缩模型",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": ["http://127.0.0.1:7612/*"]
+}

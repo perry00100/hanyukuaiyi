@@ -1,0 +1,8 @@
+小塘古榕_本地完整版/
+├─ 00_模型核心/
+├─ 01_语料数据/train_小塘榕树.jsonl
+├─ 02_训练脚本/train_xiaotang_rongshu.py
+├─ 03_API服务/api_server.py
+├─ 04_Chrome插件/（3个文件）
+├─ 启动API服务.bat
+└─ 使用说明.txt

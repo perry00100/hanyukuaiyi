@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\С������_����������\classical_150\150 �����ؽű�.py", line 49, in <module>
+    print("\U0001f680 ��ʼ���� 150 ���ռ��ż����Ͽ�")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'gbk' codec can't encode character '\U0001f680' in position 0: illegal multibyte sequence

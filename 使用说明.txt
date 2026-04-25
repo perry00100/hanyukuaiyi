@@ -1,0 +1,20 @@
+🌳 汉语快译（压缩编译）VER:0.0.01 使用步骤
+
+1. 安装依赖（打开CMD运行）：
+pip install torch transformers datasets peft accelerate bitsandbytes trl fastapi uvicorn pydantic
+
+2. 准备语料：
+在 01_语料数据/train_compress.jsonl 中填入需要压缩的文本对
+
+3. 训练模型：
+运行 02_训练脚本/train_compress.py
+
+4. 启动API：
+双击「启动API服务.bat」
+
+5. 安装Chrome插件：
+chrome://extensions/
+开启开发者模式 → 加载已解压扩展 → 选择 04_Chrome插件
+
+6. 使用：
+在插件里输入文本 → 一键压缩 → 复制给任意LLM即可省Token
